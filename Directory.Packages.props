@@ -8,7 +8,7 @@
   <PropertyGroup>
     <DotNetVersion>10.0.15</DotNetVersion>
     <ScalarVersion>3.4.3</ScalarVersion>
-    <TUnitVersion>1.87.12</TUnitVersion>
+    <TUnitVersion>1.91.1</TUnitVersion>
   </PropertyGroup>
 
   <!-- Production Dependencies -->
